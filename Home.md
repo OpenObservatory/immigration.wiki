@@ -10,7 +10,7 @@ The UNHCR did a study on forced displacement: [http://unhcr.org/556725e69.html](
 
 Portal about UNHCR population statistics: [http://popstats.unhcr.org/en/persons_of_concern](http://popstats.unhcr.org/en/persons_of_concern).
 
-The UNHCR data portal also has a [REST API](https://github.com/OpenObservatory/immigration/wiki/Home/_edit) that might be useful (for example, it has a [list of monthly arrivals by country in the Mediterranean](http://data.unhcr.org/wiki/index.php/Get-stats-mediterranean-monthly-arrivals-by-country.html) 
+The UNHCR data portal also has a [REST API](https://github.com/OpenObservatory/immigration/wiki/Home/_edit) that might be useful (for example, it has a [list of monthly arrivals by country in the Mediterranean](http://data.unhcr.org/wiki/index.php/Get-stats-mediterranean-monthly-arrivals-by-country.html). 
 
 ## Per country analysis
 
