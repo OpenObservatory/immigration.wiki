@@ -1,0 +1,6 @@
+In Italy people that are denied entry due to various circumstances will be detained inside of structures called [Centro di Identification ed Espulsione (CIE)](https://it.wikipedia.org/wiki/Centro_di_identificazione_ed_espulsione) or Center for Identification and Expulsion.
+
+Statistics about people requesting political asylum:
+
+http://www.interno.gov.it/sites/default/files/quaderno_statistico_1990_-_2014_asilo.pdf#54
+
